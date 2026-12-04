@@ -1,0 +1,2 @@
+# Optional: enables drag-and-drop
+tkinterdnd2
